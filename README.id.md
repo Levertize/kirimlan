@@ -2,9 +2,38 @@
   <a href="./README.md">English</a> | <strong>Bahasa Indonesia</strong>
 </p>
 
+<div align="center">
+
 # KirimLAN
 
 **Kirim file 2 arah dan shared clipboard real-time lewat Wi-Fi/LAN lokal, tanpa internet, tanpa cloud, dan tanpa install aplikasi di HP.**
+
+<p>
+  <a href="https://github.com/Levertize/kirimlan/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Levertize/kirimlan?style=flat-square&color=F0520B&label=rilis" alt="Rilis Terbaru" />
+  </a>
+  <a href="https://github.com/Levertize/kirimlan/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/Levertize/kirimlan/ci.yml?branch=main&style=flat-square&label=CI" alt="Status CI" />
+  </a>
+  <a href="https://github.com/Levertize/kirimlan/actions/workflows/release.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/Levertize/kirimlan/release.yml?style=flat-square&label=build%20%26%20rilis" alt="Status Build Rilis" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/github/license/Levertize/kirimlan?style=flat-square&color=18171A" alt="Lisensi MIT" />
+  </a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-636169?style=flat-square" alt="Platform: Windows, macOS, Linux" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Go-1.26-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/WebSocket-Real--Time-F0520B?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
+</p>
+
+</div>
 
 Cukup jalankan satu file aplikasi di laptop, scan QR Code dari kamera HP atau tablet, lalu langsung kirim foto, video ukuran besar, dokumen, atau link lewat browser bawaan.
 
@@ -51,7 +80,7 @@ Di Windows PowerShell:
 
 ### Opsi 2: Build dari Source Code
 
-Kebutuhan: **Go 1.24+** dan **Node.js 22+**.
+Kebutuhan: **Go 1.26+** dan **Node.js 22+**.
 
 ```bash
 git clone https://github.com/Levertize/kirimlan.git
@@ -119,6 +148,16 @@ Dokumentasi perencanaan lengkap tersedia di folder [`docs/`](./docs/):
 ---
 
 ## Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/WebSocket-18171A?style=for-the-badge&logo=socketdotio&logoColor=F0520B" alt="WebSocket" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
 - **Backend:** Go standard library (`net/http`, `embed`, `crypto/rand`), [`coder/websocket`](https://github.com/coder/websocket), [`skip2/go-qrcode`](https://github.com/skip2/go-qrcode)
 - **Frontend (Embedded):** React 19, TypeScript, Vite 6, Tailwind CSS v4, Base UI (`@base-ui/react`), Vaul, Sonner, AutoAnimate, Motion, Phosphor Icons, font offline Fontsource (`Plus Jakarta Sans` & `IBM Plex Mono`)
