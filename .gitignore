@@ -1,0 +1,26 @@
+# Binaries & build artifacts
+/kirimlan
+/kirimlan.exe
+/dist/
+*.exe
+*.exe~
+*.out
+*.test
+*.tsbuildinfo
+
+# Received transfers (runtime output)
+kirimlan-received/
+.kirimlan-*.part
+
+# Frontend dependencies & build output
+web/node_modules/
+internal/server/dist/*
+!internal/server/dist/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+anti-slop/

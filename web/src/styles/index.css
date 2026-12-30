@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg-canvas: #FAF8F6;
+  --bg-surface: #FFFFFF;
+  --bg-inset: #F4F1EF;
+  --bg-elevated: #FFFFFF;
+  --border-subtle: #E7E3DF;
+  --border-control: #DCD8D3;
+  --border-dashed: #D4CFC9;
+  --text-primary: #18171A;
+  --text-secondary: #636169;
+  --text-muted: #7A7880;
+  --accent-signal: #F0520B;
+  --accent-signal-hover: #D94706;
+  --accent-signal-active: #BE3D04;
+  --accent-signal-bar: #F2540C;
+  --accent-signal-soft: #FDEFE6;
+  --accent-signal-border: #F6D5C3;
+  --progress-track: #E7E1DD;
+  --status-success: #1EB042;
+  --status-danger: #D93829;
+  --status-danger-text: #B93815;
+  --status-danger-soft: #FEF2F2;
+  --switch-off: #D8D3CE;
+  --disabled-bg: #EAE6E2;
+  --disabled-text: #6E6B73;
+  --active-card-wash: radial-gradient(circle at 92% 96%, rgba(242, 84, 12, 0.09) 0%, rgba(242, 84, 12, 0) 58%);
+  --shadow-card: 0 1px 2px rgba(24, 23, 26, 0.035);
+  --shadow-control: 0 1px 2px rgba(24, 23, 26, 0.05);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #121110;
+  --bg-surface: #1B1A18;
+  --bg-inset: #242220;
+  --bg-elevated: #22201E;
+  --border-subtle: #2C2A27;
+  --border-control: #3A3733;
+  --border-dashed: #45413C;
+  --text-primary: #F5F3F0;
+  --text-secondary: #A6A29C;
+  --text-muted: #827E78;
+  --accent-signal: #F35E18;
+  --accent-signal-hover: #FF6E29;
+  --accent-signal-active: #E05310;
+  --accent-signal-bar: #F35E18;
+  --accent-signal-soft: rgba(243, 94, 24, 0.16);
+  --accent-signal-border: rgba(243, 94, 24, 0.34);
+  --progress-track: #2E2B28;
+  --status-success: #22C55E;
+  --status-danger: #F87171;
+  --status-danger-text: #FCA5A5;
+  --status-danger-soft: rgba(248, 113, 113, 0.14);
+  --switch-off: #3A3733;
+  --disabled-bg: #2A2825;
+  --disabled-text: #96928B;
+  --active-card-wash: radial-gradient(circle at 92% 96%, rgba(243, 94, 24, 0.12) 0%, rgba(243, 94, 24, 0) 60%);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-control: 0 1px 2px rgba(0, 0, 0, 0.34);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled),
+  a[href],
+  summary,
+  select:not(:disabled),
+  label[for],
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]),
+  [role="combobox"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-signal);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.card-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  border-radius: 16px;
+}
+
+.active-transfer-surface {
+  background-color: var(--bg-surface);
+  background-image: var(--active-card-wash);
+}
+
+.slim-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-control) transparent;
+}
+
+.slim-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.slim-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.slim-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--border-control);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
