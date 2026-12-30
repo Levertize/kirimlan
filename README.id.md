@@ -4,9 +4,13 @@
 
 <div align="center">
 
-# KirimLAN
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/kirimlan-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./docs/assets/kirimlan-logo-light.svg" />
+  <img src="./docs/assets/kirimlan-logo-light.svg" alt="KirimLAN" width="296" />
+</picture>
 
-**Kirim file 2 arah dan shared clipboard real-time lewat Wi-Fi/LAN lokal, tanpa internet, tanpa cloud, dan tanpa install aplikasi di HP.**
+<p><strong>Kirim file 2 arah dan shared clipboard real-time lewat Wi-Fi/LAN lokal, tanpa internet, tanpa cloud, dan tanpa install aplikasi di HP.</strong></p>
 
 <p>
   <a href="https://github.com/Levertize/kirimlan/releases/latest">

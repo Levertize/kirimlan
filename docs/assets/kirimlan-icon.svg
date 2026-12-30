@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="KirimLAN Icon">
+  <defs>
+    <linearGradient id="kl-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F76B1C" />
+      <stop offset="100%" stop-color="#DE4B06" />
+    </linearGradient>
+    <linearGradient id="kl-rim" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#kl-bg)" />
+  <rect x="2.5" y="2.5" width="59" height="59" rx="14.5" stroke="url(#kl-rim)" stroke-width="1" />
+  <!-- Upper left-pointing transfer arrow -->
+  <path
+    d="M25.5 16.2L15.6 24.4C15.1 24.8 15.1 25.6 15.6 26L25.5 34.2C26.2 34.8 27.2 34.3 27.2 33.4V28.4H43.2C44.9 28.4 46.3 27 46.3 25.2C46.3 23.4 44.9 22 43.2 22H27.2V17C27.2 16.1 26.2 15.6 25.5 16.2Z"
+    fill="#FFFFFF"
+  />
+  <!-- Lower right-pointing transfer arrow -->
+  <path
+    d="M38.5 47.8L48.4 39.6C48.9 39.2 48.9 38.4 48.4 38L38.5 29.8C37.8 29.2 36.8 29.7 36.8 30.6V35.6H20.8C19.1 35.6 17.7 37 17.7 38.8C17.7 40.6 19.1 42 20.8 42H36.8V47C36.8 47.9 37.8 48.4 38.5 47.8Z"
+    fill="#FFE7D9"
+  />
+</svg>

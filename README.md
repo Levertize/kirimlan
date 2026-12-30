@@ -4,9 +4,13 @@
 
 <div align="center">
 
-# KirimLAN
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/kirimlan-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./docs/assets/kirimlan-logo-light.svg" />
+  <img src="./docs/assets/kirimlan-logo-light.svg" alt="KirimLAN" width="296" />
+</picture>
 
-**Fast, offline two-way file transfer and real-time shared clipboard over your local Wi-Fi or LAN.**
+<p><strong>Fast, offline two-way file transfer and real-time shared clipboard over your local Wi-Fi or LAN.</strong></p>
 
 <p>
   <a href="https://github.com/Levertize/kirimlan/releases/latest">

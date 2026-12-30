@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 78" width="296" height="78" fill="none" role="img" aria-label="KirimLAN">
+  <defs>
+    <linearGradient id="kl-bg-l" x1="14" y1="9" x2="66" y2="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F76B1C" />
+      <stop offset="100%" stop-color="#DE4B06" />
+    </linearGradient>
+    <linearGradient id="kl-rim-l" x1="40" y1="9" x2="40" y2="67" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+    </linearGradient>
+    <filter id="kl-shadow-l" x="2" y="3" width="76" height="76" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#DE4B06" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <g filter="url(#kl-shadow-l)">
+    <rect x="11" y="9" width="58" height="58" rx="15" fill="url(#kl-bg-l)" />
+    <rect x="11.5" y="9.5" width="57" height="57" rx="14.5" stroke="url(#kl-rim-l)" stroke-width="1" />
+    <!-- Upper left-pointing transfer arrow -->
+    <path
+      d="M33.7 22.7L24.1 30.6C23.6 31 23.6 31.8 24.1 32.2L33.7 40.1C34.4 40.7 35.4 40.2 35.4 39.3V34.5H50.8C52.5 34.5 53.8 33.1 53.8 31.4C53.8 29.7 52.5 28.3 50.8 28.3H35.4V23.5C35.4 22.6 34.4 22.1 33.7 22.7Z"
+      fill="#FFFFFF"
+    />
+    <!-- Lower right-pointing transfer arrow -->
+    <path
+      d="M46.3 53.3L55.9 45.4C56.4 45 56.4 44.2 55.9 43.8L46.3 35.9C45.6 35.3 44.6 35.8 44.6 36.7V41.5H29.2C27.5 41.5 26.2 42.9 26.2 44.6C26.2 46.3 27.5 47.7 29.2 47.7H44.6V52.5C44.6 53.4 45.6 53.9 46.3 53.3Z"
+      fill="#FFE7D9"
+    />
+  </g>
+
+  <text
+    x="84"
+    y="53"
+    font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="43"
+    font-weight="800"
+    letter-spacing="-0.8"
+  ><tspan fill="#18171A">Kirim</tspan><tspan fill="#EA5A10">LAN</tspan></text>
+</svg>
